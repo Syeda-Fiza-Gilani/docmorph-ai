@@ -1,4 +1,4 @@
-# DocMorph AI     
+# DocMorph AI
 
 A full-stack web app that converts PDFs into editable Word documents. It uses OCR for scanned files and Google Gemini to clean up the extracted text before building the `.docx`. I built it to learn how a real document-processing pipeline works from upload to download.
 
